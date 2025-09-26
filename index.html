@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ductless Mini Split Installation & Repair | Gainesville, FL | Elite HVAC Solutions</title>
+    <meta name="description" content="Professional ductless mini split installation, repair & maintenance in Gainesville, FL. 24/7 emergency service. Free estimates. Call (888) 918-9104 today!">
+    <meta name="keywords" content="ductless mini splits, HVAC repair, air conditioning, Gainesville FL, 32601, 32602, 32603, 32604, 32605, 32606, 32607, 32608, 32609, 32610, 32611, 32612, Alachua County">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PZJGBZXWSD"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-PZJGBZXWSD');
+    </script>
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Elite HVAC Solutions",
+        "description": "Professional ductless mini split installation and HVAC services in Gainesville, FL",
+        "url": "https://www.elitehvacsolutions.com",
+        "telephone": "(888) 918-9104",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "3456 SW Archer Road",
+            "addressLocality": "Gainesville",
+            "addressRegion": "FL",
+            "postalCode": "32608",
+            "addressCountry": "US"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 29.6516,
+            "longitude": -82.3248
+        },
+        "openingHours": "Mo-Su 00:00-23:59",
+        "serviceArea": {
+            "@type": "GeoCircle",
+            "geoMidpoint": {
+                "@type": "GeoCoordinates",
+                "latitude": 29.6516,
+                "longitude": -82.3248
+            },
+            "geoRadius": "50000"
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "734",
+            "bestRating": "5",
+            "worstRating": "1"
+        },
+        "priceRange": "$$",
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "HVAC Services",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Ductless Mini Split Installation"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "HVAC Repair"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Air Conditioning Maintenance"
+                    }
+                }
+            ]
+        }
+    }
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* Floating CTA */
+        .floating-cta {
+            position: fixed;
+            top: 50%;
+            right: 20px;
+            transform: translateY(-50%);
+            background: #8B0000;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            box-shadow: 0 4px 20px rgba(139, 0, 0, 0.3);
+            z-index: 1000;
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+
+        .floating-cta:hover {
+            background: #A52A2A;
+            transform: translateY(-50%) scale(1.05);
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 4px 20px rgba(139, 0, 0, 0.3); }
+            50% { box-shadow: 0 4px 30px rgba(139, 0, 0, 0.5); }
+            100% { box-shadow: 0 4px 20px rgba(139, 0, 0, 0.3); }
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(26, 0, 51, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 999;
+            padding: 15px 0;
+            transition: all 0.3s ease;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: #FFD700;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #FFD700;
+        }
+
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .mobile-menu span {
+            width: 25px;
+            height: 3px;
+            background: white;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(135deg, #1a0033 0%, #2d0066 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,215,0,0.1)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            z-index: 2;
+            position: relative;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #FFD700, #FFF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 18px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 18px;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(139, 0, 0, 0.3);
+        }
+
+        .cta-button:hover {
+            background: #A52A2A;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(139, 0, 0, 0.4);
+        }
+
+        /* Sections */
+        .section {
+            padding: 80px 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1a0033;
+            margin-bottom: 50px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 60px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border-left: 5px solid #FFD700;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-card h3 {
+            color: #1a0033;
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Features */
+        .features {
+            background: #f8f9fa;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .feature {
+            text-align: center;
+            padding: 30px;
+        }
+
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #1a0033, #FFD700);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2rem;
+            color: white;
+        }
+
+        .feature h3 {
+            color: #1a0033;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        /* About Section */
+        .about {
+            background: white;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            color: #1a0033;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+        }
+
+        .about-text p {
+            color: #666;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .stat {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #1a0033;
+            display: block;
+        }
+
+        .stat-label {
+            color: #666;
+            font-weight: 500;
+        }
+
+        /* Reviews */
+        .reviews {
+            background: #1a0033;
+            color: white;
+        }
+
+        .reviews .section-title {
+            color: white;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .review-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+
+        .review-stars {
+            color: #FFD700;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+
+        .review-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .review-author {
+            font-weight: 600;
+            color: #FFD700;
+        }
+
+        /* Contact */
+        .contact {
+            background: white;
+            text-align: center;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .contact-item {
+            padding: 30px;
+            background: #f8f9fa;
+            border-radius: 15px;
+        }
+
+        .contact-item h3 {
+            color: #1a0033;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .contact-item p {
+            color: #666;
+            font-size: 1.1rem;
+        }
+
+        .phone-number {
+            color: #8B0000;
+            font-weight: 700;
+            font-size: 1.4rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #1a0033;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 30px;
+        }
+
+        .footer-section h3 {
+            color: #FFD700;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .footer-section p, .footer-section a {
+            color: #ccc;
+            text-decoration: none;
+            line-height: 1.6;
+        }
+
+        .footer-section a:hover {
+            color: #FFD700;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu {
+                display: flex;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .floating-cta {
+                right: 10px;
+                padding: 12px 16px;
+                font-size: 14px;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .section {
+                padding: 60px 0;
+            }
+
+            .container {
+                padding: 0 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating CTA -->
+    <a href="tel:8889189104" class="floating-cta">📞 (888) 918-9104</a>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Elite HVAC Solutions</div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Expert Ductless Mini Split Solutions in Gainesville, FL</h1>
+            <p>Professional installation, repair, and maintenance services for all your HVAC needs. Proudly serving Gainesville, Alachua County, and surrounding North Central Florida communities including Newberry, Archer, and High Springs.</p>
+            <a href="tel:8889189104" class="cta-button">Get Free Estimate Today</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">Comprehensive HVAC Services in Gainesville, FL</h2>
+            <p class="section-subtitle">From ductless mini split installations to emergency repairs, we provide complete HVAC solutions for residential and commercial properties throughout Alachua County and the beautiful North Central Florida region.</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Ductless Mini Split Installation</h3>
+                    <p>Expert installation of energy-efficient ductless mini split systems from top brands like Mitsubishi, Daikin, and Fujitsu. Our certified technicians ensure optimal placement and performance for maximum comfort and energy savings in your Gainesville home or business. We understand the unique subtropical climate challenges and design systems that perform efficiently through hot, humid summers and mild winters while handling the area's high humidity levels and frequent afternoon thunderstorms.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Ductless Mini Split Repair</h3>
+                    <p>Fast, reliable repair services for all ductless mini split brands and models. We diagnose and fix issues including refrigerant leaks, compressor problems, electrical faults, sensor malfunctions, and drainage issues common in Florida's humid climate. Our technicians carry extensive parts inventory to complete most repairs on the first visit, minimizing downtime for your Gainesville property and ensuring your comfort is restored quickly even during Florida's intense summer heat and humidity.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Air Conditioning Repair & Maintenance</h3>
+                    <p>Complete AC repair and preventive maintenance services for central air systems, window units, and portable air conditioners. Regular maintenance extends equipment life and prevents costly breakdowns during Florida's long cooling season. We service all major brands and provide comprehensive tune-ups that improve efficiency, reduce energy costs, and ensure reliable operation when you need it most during the intense summer heat and humidity common to North Central Florida.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Heating System Services</h3>
+                    <p>Professional heating system installation, repair, and maintenance including furnaces, heat pumps, and electric heating systems. Keep your family comfortable during Florida's mild but occasionally chilly winters with reliable heating solutions designed for the subtropical climate. We specialize in high-efficiency heat pump systems that provide both heating and cooling capabilities perfect for Gainesville's year-round comfort needs and energy efficiency requirements.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Indoor Air Quality Solutions</h3>
+                    <p>Comprehensive indoor air quality services including air purifier installation, humidity control systems, UV light sanitizers, and advanced filtration systems to ensure clean, healthy air in your Gainesville property. We address high humidity, allergens, pollutants, and mold concerns common to Florida's subtropical climate, helping you breathe easier and maintain optimal indoor comfort throughout the year in the challenging North Central Florida environment.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Ductwork Installation & Repair</h3>
+                    <p>Professional ductwork design, installation, and repair services. We seal leaks, improve airflow, and optimize your duct system for maximum efficiency and comfort throughout your home or commercial space. Our Florida ductwork services include moisture control solutions, proper insulation upgrades, and sizing calculations designed specifically for the subtropical climate's high humidity and cooling demands common to the Gainesville area.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Thermostat Installation & Repair</h3>
+                    <p>Smart thermostat installation and repair services for all major brands including Nest, Honeywell, and Ecobee. Upgrade to programmable and WiFi-enabled thermostats for enhanced comfort and energy savings. We provide complete setup, programming, and integration with your existing HVAC systems, plus training on how to maximize your energy savings potential during Florida's long cooling season and rising energy costs.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Refrigerant Leak Detection</h3>
+                    <p>Advanced leak detection services using electronic leak detectors and UV dye testing. We quickly locate and repair refrigerant leaks to restore system efficiency and prevent environmental damage. Our technicians are EPA certified and follow all regulations for refrigerant handling and disposal, ensuring safe and compliant service for your Gainesville property while protecting Florida's sensitive ecosystems and water resources.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>HVAC System Noise Reduction</h3>
+                    <p>Specialized noise reduction services to eliminate rattling, humming, and other disruptive sounds from your HVAC equipment. We identify noise sources and implement effective soundproofing solutions including vibration dampeners, acoustic barriers, and equipment isolation to restore peaceful operation. This is especially important in Gainesville's close-knit neighborhoods where noise control enhances quality of life and maintains good neighbor relations.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Insulation Services</h3>
+                    <p>Professional insulation installation and upgrade services for attics, walls, and crawl spaces. Proper insulation reduces energy costs and improves HVAC system efficiency in Florida's hot, humid climate. We install blown-in, batt, and spray foam insulation to meet your specific needs and budget, helping you maintain comfortable temperatures year-round while protecting against moisture infiltration and heat gain common in the subtropical North Central Florida region.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Expansion Tank Installation</h3>
+                    <p>Expert expansion tank installation and replacement for hydronic heating systems and water heaters. Properly sized expansion tanks prevent pressure buildup and extend system life. We assess your system requirements and install the appropriate tank size for optimal performance, safety, and longevity of your heating and hot water systems, using materials designed to handle Florida's water conditions and temperature variations.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Commercial HVAC Services</h3>
+                    <p>Comprehensive commercial HVAC solutions including rooftop units, VRF systems, and large-scale ductless installations. We serve offices, retail spaces, restaurants, and industrial facilities throughout the Gainesville area. Our commercial services include preventive maintenance programs, emergency repair contracts, and energy efficiency consulting to keep your business comfortable and operational year-round in Florida's demanding subtropical climate.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Emergency HVAC Repair</h3>
+                    <p>24/7 emergency HVAC repair services for urgent heating and cooling issues. Our emergency technicians are available around the clock to restore comfort to your Gainesville property when you need it most. We maintain fully stocked service vehicles and prioritize emergency calls for fastest response times, ensuring your comfort is restored as quickly as possible, especially during Florida's intense summer heat, humidity, and severe weather events.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Energy Efficiency Audits</h3>
+                    <p>Comprehensive energy audits to identify opportunities for improved HVAC efficiency and reduced utility costs. We provide detailed reports and recommendations for system upgrades and improvements. Our audits include thermal imaging, airflow testing, and efficiency analysis to help you maximize your energy savings potential and reduce your environmental impact while maintaining optimal comfort in Florida's energy-intensive cooling climate.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Ventilation System Services</h3>
+                    <p>Professional ventilation system design, installation, and maintenance including exhaust fans, whole-house ventilation, and commercial ventilation systems to ensure proper air circulation and quality. We address humidity control, air exchange rates, and code compliance for optimal indoor environments that promote health and comfort in Florida's high humidity subtropical climate typical of the Gainesville area.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Heat Pump Services</h3>
+                    <p>Complete heat pump installation, repair, and maintenance services for both air-source and geothermal systems. Heat pumps provide efficient year-round comfort in Florida's subtropical climate. We specialize in high-efficiency heat pump systems that deliver exceptional performance and energy savings while providing both heating and cooling capabilities perfect for Gainesville's mild winters and hot, humid summers.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Humidity Control Solutions</h3>
+                    <p>Specialized humidity control services designed for Florida's high humidity subtropical climate. We provide whole-house dehumidification systems, humidity monitoring, and moisture management solutions to prevent mold, mildew, and indoor air quality issues. Our humidity control expertise ensures your HVAC system operates efficiently while maintaining comfortable indoor environments in Gainesville's challenging humid conditions.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Storm Damage HVAC Repair</h3>
+                    <p>Emergency storm damage repair services for HVAC systems affected by Florida's severe weather including hurricanes, thunderstorms, and flooding. We provide rapid response assessment, emergency repairs, and complete system restoration to get your Gainesville property back to comfortable conditions quickly after weather-related damage, working with insurance companies to streamline the repair process.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features section">
+        <div class="container">
+            <h2 class="section-title">Why Choose Elite HVAC Solutions in Gainesville?</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Expert Technicians</h3>
+                    <p>Our certified HVAC professionals have years of experience and ongoing training on the latest ductless mini split technologies and installation techniques. All technicians are EPA certified and undergo continuous education to stay current with industry best practices, manufacturer specifications, and Florida's unique subtropical climate considerations including humidity management and energy efficiency requirements.</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">⚡</div>
+                    <h3>24/7 Emergency Service</h3>
+                    <p>Round-the-clock emergency repair services ensure your comfort is restored quickly, even during weekends and holidays throughout the Gainesville area. Our emergency response team maintains fully equipped service vehicles for immediate assistance when you need it most, especially during Florida's intense summer heat, severe weather events, and hurricane season.</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">💰</div>
+                    <h3>Free Estimates</h3>
+                    <p>Transparent, no-obligation estimates for all ductless mini split installations and major HVAC projects. We provide detailed quotes with no hidden fees and explain all options to help you make informed decisions about your comfort investment and energy efficiency improvements for your North Central Florida subtropical property.</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Licensed & Insured</h3>
+                    <p>Fully licensed, bonded, and insured HVAC contractor serving Gainesville, FL and surrounding Alachua County communities with complete peace of mind. We maintain comprehensive insurance coverage and all required state and local licenses for your protection and confidence in our professional services throughout North Central Florida.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Gainesville's Premier Ductless Mini Split Specialists</h2>
+                    <p>Elite HVAC Solutions has been proudly serving Gainesville, Florida and the surrounding Alachua County communities for over a decade. We specialize in ductless mini split systems, providing expert installation, repair, and maintenance services that keep your home or business comfortable year-round in the unique subtropical climate of North Central Florida. Our deep understanding of the area's weather patterns, humidity levels, and seasonal variations allows us to recommend and install systems that perform optimally in these demanding hot, humid conditions.</p>
+                    
+                    <p>Our team of certified HVAC technicians understands the specific climate challenges of Florida's subtropical region. From the intense summer heat and humidity that can strain cooling systems to the mild but occasionally chilly winters, we provide reliable solutions that perform when you need them most. Our Florida expertise extends to understanding humidity management, mold prevention, and energy efficiency requirements that affect HVAC performance in the Gainesville area and throughout Alachua County.</p>
+                    
+                    <p>Located in the heart of North Central Florida, we proudly serve Gainesville (32601, 32602, 32603, 32604, 32605, 32606, 32607, 32608, 32609, 32610, 32611, 32612) and surrounding communities including Newberry, Archer, High Springs, Alachua, and the greater University of Florida area. Our local presence means faster response times and personalized service that larger companies simply cannot match. We understand the unique needs of families, students, professionals, and businesses who call this vibrant college town home, from dealing with high humidity to managing energy costs during the long cooling season.</p>
+                    
+                    <p>We partner with leading manufacturers like Mitsubishi Electric, Daikin, Fujitsu, and LG to offer the most advanced ductless mini split technology available. Whether you need a single-zone system for a dorm room or apartment, or a multi-zone solution for your entire home or business, we have the expertise to design and install the perfect system for your needs and budget. Our installations are backed by manufacturer warranties and our commitment to quality workmanship that stands up to Florida's demanding subtropical climate conditions.</p>
+                    
+                    <p>Our commitment to excellence extends beyond installation to comprehensive maintenance and repair services specifically designed for North Central Florida's challenging environment. We believe in building long-term relationships with our customers through reliable service, fair pricing, and honest communication. Many of our customers have been with us for years, trusting us with their comfort needs and referring friends and family to our services. This trust is built on consistent performance and genuine care for our Florida community.</p>
+                    
+                    <p>As a locally owned and operated business, we understand the importance of supporting our North Central Florida community. We participate in local events, support area charities, and employ local residents who share our commitment to quality service. When you choose Elite HVAC Solutions, you're not just getting expert HVAC service – you're supporting a business that cares about Gainesville and its residents. We're invested in the success and comfort of our neighbors because this vibrant college town is our home too, and we're committed to helping our community thrive in Florida's unique subtropical climate while maintaining the energy efficiency and comfort that makes living in the Sunshine State enjoyable year-round.</p>
+                </div>
+                
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-number">2100+</span>
+                        <span class="stat-label">Systems Installed</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">734</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Emergency Service</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews section">
+        <div class="container">
+            <h2 class="section-title">Real Reviews from Satisfied Customers</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Elite HVAC Solutions installed our ductless mini split system last spring and we couldn't be happier. The technicians were professional, clean, and explained everything thoroughly. Our energy bills have dropped significantly and the house stays perfectly comfortable even during Gainesville's hottest summer days and most humid conditions. The system handles Florida's climate beautifully and is so quiet we barely know it's running. Highly recommend for anyone in the Gainesville area!"</p>
+                    <p class="review-author">- Amanda R., Gainesville (32608)</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"When our AC went out during a July heat wave, Elite HVAC came out the same day for emergency service. They diagnosed the problem quickly and had us back up and running within hours. Their 24/7 service saved us from a sweltering house during one of Florida's most intense summer heat spells! The repair was done right the first time and the price was very fair. These guys really understand Florida's climate and how to keep systems running in extreme heat and humidity."</p>
+                    <p class="review-author">- Carlos M., Newberry Area</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"We had Elite HVAC install a multi-zone ductless system in our new home near UF campus. From the initial consultation to final installation, everything was handled professionally. The system is whisper quiet and incredibly efficient, even with Florida's high humidity and heat. The team even helped us get rebates from GRU and explained how to maximize our energy savings. Outstanding service from a local company that really understands subtropical living!"</p>
+                    <p class="review-author">- Dr. Patricia L., University Area</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title">Get Your Free Estimate Today</h2>
+            <p class="section-subtitle">Ready to upgrade to an efficient ductless mini split system? Contact Elite HVAC Solutions for expert installation and service throughout Gainesville, FL and Alachua County.</p>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>📞 Call Us Now</h3>
+                    <p class="phone-number">(888) 918-9104</p>
+                    <p>Available 24/7 for emergencies</p>
+                </div>
+                
+                <div class="contact-item">
+                    <h3>📍 Service Area</h3>
+                    <p>Gainesville, FL (32601-32612)</p>
+                    <p>Alachua County, University of Florida area, Newberry, Archer, High Springs, Alachua, and surrounding North Central Florida communities</p>
+                </div>
+                
+                <div class="contact-item">
+                    <h3>⏰ Business Hours</h3>
+                    <p>Monday - Friday: 7:00 AM - 7:00 PM</p>
+                    <p>Saturday - Sunday: 8:00 AM - 6:00 PM</p>
+                    <p>Emergency Service: 24/7</p>
+                </div>
+            </div>
+            
+            <a href="tel:8889189104" class="cta-button">Call Now for Free Estimate</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Elite HVAC Solutions</h3>
+                    <p>Your trusted ductless mini split specialists serving Gainesville, FL and surrounding Alachua County communities since 2013. Licensed, insured, and committed to your subtropical comfort.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <p>Ductless Mini Split Installation<br>
+                    HVAC Repair & Maintenance<br>
+                    Emergency Service<br>
+                    Indoor Air Quality<br>
+                    Commercial HVAC</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>Phone: (888) 918-9104<br>
+                    Service Area: Gainesville, FL & Alachua County<br>
+                    Licensed & Insured<br>
+                    24/7 Emergency Service</p>
+                </div>
+            </div>
+            
+            <p>&copy; 2024 Elite HVAC Solutions. All rights reserved. Licensed HVAC contractor serving Gainesville, Florida and Alachua County.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+        
+        mobileMenu.addEventListener('click', () => {
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.style.background = 'rgba(26, 0, 51, 0.98)';
+            } else {
+                nav.style.background = 'rgba(26, 0, 51, 0.95)';
+            }
+        });
+    </script>
+</body>
+</html>
+
+
+
